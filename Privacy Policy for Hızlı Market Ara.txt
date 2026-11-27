@@ -1,0 +1,28 @@
+Privacy Policy for Hızlı Market Arabam
+Effective date: 27.11.2026
+Developer and data controller: Erdem Teryaki
+Contact: [erdemteryaki@gmail.com]
+
+Information stored on your device
+Your best score, gold balance, cart upgrades and sound setting are stored only on your device. The game has no user accounts and this information is not sent to the developer. If your device backup service is enabled, this data may be included in your backup.
+
+Advertising
+The game shows ads provided by Google AdMob. Google's advertising software may automatically collect and share the following data:
+
+IP address (which may be used to estimate your general location)
+Interactions such as app launches, taps and video views
+Diagnostic information such as crash logs and performance data
+Android advertising ID, app set ID and similar device identifiers
+This data is used for advertising, analytics and fraud prevention, and is encrypted in transit. It may be processed on servers outside your country. Learn more: How Google uses information from sites or apps that use its services and the Google Privacy Policy.
+
+Your choices
+Where required, you are asked for your consent to ads. You can change your choice using the ad privacy settings button in the main menu (shown as "Reklam gizlilik ayarları"). You can also delete or reset your advertising ID in Android settings. Clearing the app data or uninstalling the game deletes the data saved on your device.
+
+Your rights
+Depending on where you live (including under the GDPR and the Turkish Personal Data Protection Law, KVKK), you may have the right to access, correct or delete your personal data, or to object to its processing. Contact us at the email address above.
+
+Children
+The game is not directed at children under 13.
+
+Changes
+If this policy changes, the updated version will be published on this page.
